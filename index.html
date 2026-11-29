@@ -361,9 +361,9 @@ footer a:hover { color: var(--text); }
           <h3>Crossbook</h3>
           <span class="badge public">Public</span>
         </div>
-        <p class="desc">Multi-venue crypto order book reconstruction in C++20. Order book code usually assumes it is correct; Crossbook proves it, verifying the rebuilt Kraken and Binance L2 books against exchange checksums on every update from the live streams.</p>
+        <p class="desc">Multi-venue crypto order book reconstruction in C++20. Order book code usually assumes it is correct; Crossbook proves it, checking the rebuilt Kraken L2 book against the exchange's own checksum on every update from the live stream, 211,733 verified with zero mismatches. The Binance decoder is tested against Binance's documented message shapes and fuzzed, not against live traffic.</p>
         <ul class="fact-list">
-          <li><span class="tick">+</span>Checksum-verified on every book update</li>
+          <li><span class="tick">+</span>Kraken book checksum-verified on every update</li>
           <li><span class="tick">+</span>Header-only feed handlers, two venues</li>
         </ul>
         <div class="tags">
