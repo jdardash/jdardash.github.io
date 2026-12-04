@@ -1,0 +1,15 @@
+# secrets
+.env
+.env.*
+
+# dependencies and build output
+node_modules/
+dist/
+build/
+.venv/
+venv/
+
+# logs and junk
+*.log
+.DS_Store
+Thumbs.db
